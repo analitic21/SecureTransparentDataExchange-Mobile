@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SecureTransparentDataExchangeMobileApp"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.LoginActivity" android:exported="false" />
+        <activity android:name=".activities.RegistrationActivity" android:exported="false" />
+        <activity android:name=".activities.RecoverPasswordActivity" android:exported="false" />
+        <activity android:name=".activities.NewPasswordActivity" android:exported="false" />
+        <activity android:name=".activities.ScannerActivity" android:exported="false" />
+        <activity android:name=".activities.TwoFactorActivity" android:exported="false" />
+        <activity android:name=".activities.ParcelListActivity" android:exported="false" />
+        <activity android:name=".activities.ParcelDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.ShipmentListActivity" android:exported="false" />
+        <activity android:name=".activities.ShipmentDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.TwoFactorSetupActivity"/>
+        <activity android:name=".activities.DevicesActivity" android:exported="false" />
+        <activity android:name=".activities.MapActivity" android:exported="false" />
+        <activity android:name=".activities.CourierStatusUpdateActivity" android:exported="false" />
+        <activity android:name=".activities.FeedbackActivity" android:exported="false" />
+        <activity
+            android:name=".activities.PrivacyPolicyActivity"
+            android:exported="false" />
+
+
+        <meta-data
+            android:name="org.osmdroid.config.Configuration.getUserAgentValue"
+            android:value="SecureTransparentDataExchangeMobileApp" />
+
+        <service
+            android:name=".services.GpsTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+    </application>
+
+</manifest>

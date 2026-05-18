@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnParcels"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Parcels" />
+
+        <Button
+            android:id="@+id/btnShipments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Shipments" />
+
+      
+        <Button
+            android:id="@+id/btnDevices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Devices" />
+
+        <Button
+            android:id="@+id/btnMap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Map" />
+
+        <Button
+            android:id="@+id/btnScanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scanner" />
+
+        <Button
+            android:id="@+id/btnStartTracking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Tracking" />
+
+        <Button
+            android:id="@+id/btnStopTracking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop Tracking" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout" />
+
+        <Button
+            android:id="@+id/btnPrivacy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Privacy Policy" />
+			
+			<Button
+    android:id="@+id/enable2faButton"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Enable 2FA" />
+
+<Button
+    android:id="@+id/disable2faButton"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Disable 2FA" />
+
+    </LinearLayout> 
+
+</ScrollView>
